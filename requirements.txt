@@ -1,0 +1,4 @@
+requests
+chromadb
+tiktoken
+sentence-transformers
